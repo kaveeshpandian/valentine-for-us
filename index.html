@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Pattuttyy ❤️</title>
+
+<style>
+body {
+  margin:0;
+  font-family:'Comic Sans MS', cursive;
+  background: linear-gradient(135deg,#ffd6e7,#ffeef7);
+  text-align:center;
+  overflow-x:hidden;
+}
+
+/* Floating hearts */
+body::before {
+  content:"💖 💕 💗 💓 💘 💞";
+  position:fixed;
+  width:100%;
+  animation: float 12s linear infinite;
+  font-size:22px;
+  opacity:0.25;
+}
+
+@keyframes float {
+  0% {transform: translateY(100vh);}
+  100% {transform: translateY(-100vh);}
+}
+
+/* Card */
+.card {
+  background:white;
+  width:90%;
+  max-width:420px;
+  margin:80px auto;
+  padding:25px;
+  border-radius:25px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+  position:relative;
+}
+
+button {
+  padding:12px 20px;
+  border:none;
+  border-radius:20px;
+  font-size:16px;
+  cursor:pointer;
+  margin:8px;
+}
+
+.pink { background:#ff66a3; color:white; }
+.gray { background:#999; color:white; position:absolute; }
+.back { background:#ff99c8; }
+
+.song {
+  background:#ffe6f2;
+  padding:12px;
+  margin:10px 0;
+  border-radius:15px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+h1 { color:#ff4d88; }
+
+</style>
+</head>
+<body>
+
+<div id="app"></div>
+
+<script>
+
+let yesCount=0;
+
+function landing(){
+document.getElementById("app").innerHTML = `
+<div class="card">
+<h1>Pattuttyy 💕</h1>
+<h2>Will you be my Valentine?</h2>
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="150"><br>
+<button class="pink" id="yesBtn" onclick="yesClick()">Yes 💖</button>
+<button class="gray" id="noBtn" onmouseover="moveNo()">No 😜</button>
+</div>
+`;
+}
+
+function moveNo(){
+let btn=document.getElementById("noBtn");
+btn.style.top=Math.random()*200+"px";
+btn.style.left=Math.random()*200+"px";
+}
+
+function yesClick(){
+yesCount++;
+if(yesCount==1){
+document.getElementById("yesBtn").innerText="yesss? ryt 😌";
+}
+else if(yesCount==2){
+document.getElementById("yesBtn").innerText="yesss baby 💖";
+}
+else{
+finalScreen();
+}
+}
+
+function finalScreen(){
+document.getElementById("app").innerHTML=`
+<div class="card">
+<h1>Congratulations 🥰</h1>
+<p>You made the best decision chellss !! 💖</p>
+<img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif" width="220"><br>
+<button class="pink" onclick="gifts()">Click here for your special gifts Pattutty 🎁</button>
+<br><button class="back" onclick="landing()">Back</button>
+</div>
+`;
+}
+
+function gifts(){
+document.getElementById("app").innerHTML=`
+<div class="card">
+<h1>Your Special Gifts 🎁</h1>
+<img src="https://media.giphy.com/media/l4FGpP4lxGGgK5CBW/giphy.gif" width="150"><br>
+<button class="pink" onclick="playlist()">🎁 Gift 1 🤗🤗</button>
+<button class="pink" onclick="letter()">🎁 Gift 2 💌</button>
+<br><button class="back" onclick="finalScreen()">Back</button>
+</div>
+`;
+}
+
+function playlist(){
+document.getElementById("app").innerHTML=`
+<div class="card">
+<h1>Our Playlist 🎶</h1>
+
+<div class="song" onclick="window.open('https://www.youtube.com/results?search_query=Hey+Nenjame+Ennai+Noki+Paayum+Thotta')">
+1️⃣ Hey Nenjame – Ennai Noki Paayum Thotta
+</div>
+
+<div class="song" onclick="window.open('https://www.youtube.com/results?search_query=Aaruyire+Guru+song')">
+2️⃣ Aaruyire – Guru
+</div>
+
+<div class="song" onclick="window.open('https://www.youtube.com/results?search_query=Mazhai+Varum+Panithuli+Veppam')">
+3️⃣ Mazhai Varum Panithuli – Veppam
+</div>
+
+<div class="song" onclick="window.open('https://www.youtube.com/results?search_query=Thangapoovey+Madharasi')">
+4️⃣ Thangapoovey – Madharasi
+</div>
+
+<div class="song" onclick="window.open('https://www.youtube.com/results?search_query=Dhimu+Dhimu+Engeyum+Kaadhal')">
+5️⃣ Dhimu Dhimu – Engeyum Kaadhal
+</div>
+
+<button class="back" onclick="gifts()">Back</button>
+</div>
+`;
+}
+
+function letter(){
+document.getElementById("app").innerHTML=`
+<div class="card" style="background:#fffaf5; border:2px solid #f5c6d6;">
+<h1 style="font-family:Georgia, serif; color:#c2185b;">💌 For My Pattutty</h1>
+
+<div style="
+  background:#fffdf9;
+  padding:20px;
+  border-radius:15px;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+  text-align:left;
+  line-height:1.7;
+  font-family:Georgia, serif;
+  font-size:15px;
+  color:#5a2a2a;
+">
+
+Hey love,<br><br>
+
+You are literally the best thing happened to my life, and you are the only thing I ever want in my life.<br><br>
+
+I know, these times sometimes getting tough for us with this "distance" barrier, but trust me, I feel so close to you now (ever) in recent times, and am trusting God for making this the very last phase, without each being unreachable physically.<br><br>
+
+And you know what?<br>
+You have changed me baby, literally this man to take care, to smile for little things, to blush even.<br><br>
+
+All these little fights and misunderstandings are nowhere close to the intensity of "our love" baby.<br><br>
+
+I believe in karma, and I believe I might have something really good to have you as my bestfriend, girlfriend, my partner, my another mother and my wife in future.<br><br>
+
+I will literally do everything to make you feel special and best ever in the world.<br><br>
+
+I Love you!<br><br>
+
+— yours,<br>
+<strong>Kaveesh ❤️</strong>
+
+</div>
+
+<button class="back" onclick="gifts()">Back</button>
+</div>
+`;
+}
+
+landing();
+
+</script>
+
+</body>
+</html>
